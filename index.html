@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ronald Calagui | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- ═══ NAVBAR ═══ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="logo"><span class="logo-first">Ronald</span><span class="logo-last"> Calagui</span></div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ 
+  <!-- ═══ HERO ═══ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-line">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-name">Ronald</span>
+      </h1>
+      <p class="hero-tagline">
+        <span class="tagline-part">IT Student</span><span class="tagline-sep"> &middot; </span><span class="tagline-part">Web Development Track</span><span class="tagline-sep"> &middot; </span><span class="tagline-part">Aspiring Cybersecurity Professional</span>
+      </p>
+      <p class="hero-sub">
+        Building practical web applications while developing a strong foundation
+        in cybersecurity, networking, and secure software development.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <!-- GitHub link here (username) -->
+        <a href="https://github.com/smileycyber" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        <a href="mailto:ronald.calagui.i@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+ 
+    <!-- HERO IMAGE -->
+    <div class="hero-image-wrap">
+      <div class="hero-image-ring">
+        <img
+          src="images/profile.jpg"
+          alt="Ronald Calagui"
+          class="hero-photo"
+          onerror="this.parentElement.parentElement.classList.add('no-photo')"
+        />
+        <div class="hero-photo-fallback" aria-hidden="true">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </div>
+  </section>
+ 
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a 3rd-year <strong>Bachelor of Science in Information Technology</strong> student
+            under the Web Development track. Alongside my coursework, I'm starting to
+            explore Linux and cybersecurity concepts.
+          </p>
+          <p>
+            My goal is to build a strong foundation in both web development and
+            security — understanding how systems work is the first step toward
+            understanding how to protect them.
+          </p>
+          <div class="about-badges">
+            <span class="badge"><i class="fas fa-graduation-cap"></i> BSIT — Web Dev Track</span>
+            <span class="badge"><i class="fas fa-layer-group"></i> 3rd Year</span>
+            <span class="badge"><i class="fas fa-shield-halved"></i> Learning Security</span>
+            <span class="badge-break"></span>
+            <span class="badge"><i class="fas fa-school"></i> Cagayan State University – Carig Campus</span>
+            <span class="badge"><i class="fas fa-location-dot"></i> Tuguegarao City, Philippines</span>
+          </div>
+        </div>
+ 
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">3rd</span>
+            <span class="stat-label">Year Level</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">&infin;</span>
+            <span class="stat-label">Drive to Learn</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <h2 class="section-title">Skills &amp; <span class="accent">Tools</span></h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 class="skill-group-title"><i class="fas fa-code"></i> Web Development</h3>
+          <div class="skill-pills">
+            <span class="pill pill-beginner">HTML5 <em>(Beginner)</em></span>
+            <span class="pill pill-beginner">CSS3 <em>(Beginner)</em></span>
+            <span class="pill pill-learning">JavaScript <em>(Learning)</em></span>
+            <span class="pill pill-learning">PHP <em>(Learning)</em></span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title"><i class="fas fa-laptop-code"></i> Programming &amp; Database</h3>
+          <div class="skill-pills">
+            <span class="pill pill-beginner">VB.NET <em>(Beginner)</em></span>
+            <span class="pill pill-beginner">MySQL <em>(Beginner)</em></span>
+            <span class="pill pill-beginner">SQL <em>(Beginner)</em></span>
+            <span class="pill pill-learning">Git <em>(Learning)</em></span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title"><i class="fas fa-network-wired"></i> Networking</h3>
+          <div class="skill-pills">
+            <span class="pill pill-beginner">Cable Crimping</span>
+            <span class="pill pill-beginner">Ethernet File Sharing</span>
+            <span class="pill pill-learning">Subnetting <em>(Learning)</em></span>
+            <span class="pill pill-learning">Cisco Packet Tracer <em>(Learning)</em></span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title"><i class="fas fa-wrench"></i> Tools &amp; OS</h3>
+          <div class="skill-pills">
+            <span class="pill pill-beginner">VS Code</span>
+            <span class="pill pill-beginner">Visual Studio</span>
+            <span class="pill pill-beginner">Windows</span>
+            <span class="pill pill-learning">VirtualBox <em>(Learning)</em></span>
+            <span class="pill pill-learning">Linux <em>(Learning)</em></span>
+            <span class="pill pill-learning">Kali Linux <em>(Learning)</em></span>
+          </div>
+        </div>
+      </div>
+      <p class="skills-note"><i class="fas fa-circle-info"></i> Skills marked <em>(Learning)</em> are actively being studied — honest progress, not claimed proficiency.</p>
+    </div>
+  </section>
+ 
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      <div class="project-grid">
+ 
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-status status-done"><i class="fas fa-circle-check"></i> Completed</span>
+            <span class="project-num">01</span>
+          </div>
+          <img src="images/tourism-website.png" alt="Tourism Website Preview" class="project-img"
+               onerror="this.style.display='none'" />
+          <h3 class="project-title">Tourism Website</h3>
+          <p class="project-desc">
+            A static website showcasing local tourism destinations. Built with HTML
+            and CSS, focused on page structure and layout. Currently offline / not
+            yet deployed.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+          </div>
+          <div class="project-links">
+            <span class="proj-link-muted"><i class="fab fa-github"></i> Not yet on GitHub</span>
+          </div>
+        </div>
+ 
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-status status-wip"><i class="fas fa-clock"></i> In Progress</span>
+            <span class="project-num">02</span>
+          </div>
+          <img src="images/library-book-rental-system.png" alt="Library System Preview" class="project-img"
+               onerror="this.style.display='none'" />
+          <h3 class="project-title">Library Book Rental System</h3>
+          <p class="project-desc">
+            A desktop application for managing library book rentals, built with
+            VB.NET and MySQL using an MVC structure. Includes basic security
+            features (AI-assisted). Some functionality still being debugged.
+          </p>
+          <div class="project-tags">
+            <span class="tag">VB.NET</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MVC</span>
+          </div>
+          <div class="project-links">
+            <!-- EDIT: once you push this project to GitHub, replace # with the repo URL -->
+            <span class="proj-link-muted"><i class="fab fa-github"></i> Not yet on GitHub</span>
+          </div>
+        </div>
+ 
+        <!-- PROJECT 3 -->
+        <div class="project-card project-card-soon">
+          <div class="project-header">
+            <span class="project-status status-planned"><i class="fas fa-hourglass-start"></i> Planned</span>
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="project-title">Next Project</h3>
+          <p class="project-desc">
+            More projects are on the way as I continue learning and building.
+            Check back soon!
+          </p>
+          <div class="project-links">
+            <span class="proj-link-muted"><i class="fas fa-hourglass-half"></i> Coming Soon</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="section section-alt">
+    <div class="section-inner">
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      <p class="contact-sub">Open to feedback, collaborations, and learning opportunities.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-label"><i class="fas fa-envelope fa-lg"></i> Email</span>
+            <a href="mailto:ronald.calagui.i@gmail.com" class="contact-val">ronald.calagui.i@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label"><i class="fab fa-github fa-lg"></i> GitHub</span>
+            <!-- EDIT: replace [your-username] with your actual GitHub username once you create it -->
+            <a href="https://github.com/smileycyber" target="_blank" rel="noopener" class="contact-val">
+              github.com/smileycyber
+            </a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label"><i class="fas fa-location-dot fa-lg"></i> Location</span>
+            <span class="contact-val">Tuguegarao City, Philippines</span>
+          </div>
+        </div>
+ 
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p>&copy; 2026 Ronald Calagui</p>
+    <p class="footer-sub"><i class="fas fa-code"></i> Built with HTML, CSS &amp; JavaScript &middot; <i class="fas fa-cloud-arrow-up"></i> Deployed on Vercel</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
